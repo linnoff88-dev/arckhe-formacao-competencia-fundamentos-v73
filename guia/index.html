@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O agente que faz (Formação Competência com Agentes · curso 1 de 15) — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-formacao-competencia-fundamentos-v73/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+.wrap a{color:#697B93}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
+.wrap li{margin:.4rem 0}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>O agente que faz (Formação Competência com Agentes · curso 1 de 15)</h1><p>Curso aberto e gratuito do ARCKHÉ AI, formato ARCKHÉ AI Learning v7.3: Claude Code no terminal, do zero. Sete aulas: chat × agente e o loop, instalar e abrir na pasta certa, permissões e a trava do `.env`, contexto e ...</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-formacao-competencia-fundamentos-v73/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-formacao-competencia-fundamentos-v73/guia/">Guia</a></div>
+<div class="wrap">
+<h1>O agente que faz (Formação Competência com Agentes · curso 1 de 15)</h1>
+<p>Curso aberto e gratuito do ARCKHÉ AI, formato ARCKHÉ AI Learning v7.3: Claude Code no terminal, do zero. Sete aulas: chat × agente e o loop, instalar e abrir na pasta certa, permissões e a trava do <code>.env</code>, contexto e sessões, pedido com "pronto quando", explorar e planejar, e da documentação de uma API ao seu próprio comando.</p>
+<ul>
+<li>Plano, fontes e datas de conferência: <code>PLANO.md</code>.</li>
+<li>Kit (repo próprio, uma tag por aula): <code>~/projetos/formacao-competencia-fundamentos-kit</code> (remoto previsto: <code>linnoff88-dev/formacao-competencia-fundamentos-kit</code>).</li>
+<li>Estado: <strong>local, não publicado</strong> (aguardando revisão do Nei).</li>
+</ul>
+<h2>O processo, do início ao fim</h2>
+<p>1. 🧠 Planejar as aulas e conferir os fatos na documentação oficial (tabela no <code>PLANO.md</code>, coluna "atualizado em").</p>
+<p>2. 🧠 Montar o kit em <code>~/projetos/formacao-competencia-fundamentos-kit</code>; as tags <code>aula1</code>…<code>aula7</code> saem de <code>bash scripts/refazer-tags-kit.sh</code> rodado dentro do kit numa branch órfã.</p>
+<p>3. 🧠 Escrever cada bloco que o aluno cola em <code>captura/blocos/<aula><letra>-<nome>.sh</code>.</p>
+<p>4. ⚙️ Capturar as saídas reais 2× e comparar: <code>KIT_LOCAL=~/projetos/formacao-competencia-fundamentos-kit bash captura/capturar.sh</code> (5 blocos chamam <code>claude -p</code> pela assinatura; o <code>a7c-atalho</code> não é capturado porque mexe no <code>~/.local/bin</code>).</p>
+<p>5. 🧠 Escrever as aulas em <code>conteudo/pt/aulas/*.json</code> com marcadores <code>@@bloco:x@@</code>, <code>@@saida:x@@</code>, <code>@@arquivo:aulaN:caminho@@</code> (guardar uma cópia com marcadores fora do repo).</p>
+<p>6. ⚙️ Resolver os marcadores e conferir: <code>python3 ~/.claude/skills/formato-curso-v73/scripts/resolver-kit.py .</code> e <code>… --conferir</code>.</p>
+<p>7. ⚙️ Imagens pelo Codex image_gen (assinatura): <code>bash scripts/imagens.sh</code> (capa V15 + cenas V18).</p>
+<p>8. ⚙️ Gerar e validar: <code>python3 gerar.py && python3 validar.py --links</code>.</p>
+<p>9. ⚙️ Conferir as telas: <code>node ~/.claude/skills/formato-curso-v73/scripts/conferir-tela.cjs .</code> (1366 e 390 px).</p>
+<p>10. 🤖 Revisor independente (Agent novo), nota em <code>~/projetos/wifi/scripts/revisor-nota.py</code>.</p>
+<p>11. 🧠 Publicar (só depois da revisão do Nei): commit + push dos dois repos, GitHub Pages da raiz da main.</p>
+<h2>Mais no ARCKHÉ AI</h2>
+<ul>
+<li><a href="https://linnoff88-dev.github.io/arckhe-formacao-competencia-fundamentos-v73/cursos/395-formacao-competencia-com-agentes-1-o-agente-que-faz-pare-de-copiar-e-colar-v7-3/">Ficha deste curso</a></li>
+<li><a href="https://linnoff88-dev.github.io/arckhe-formacao-competencia-fundamentos-v73/aprender-inteligencia-artificial/">Guia: como aprender inteligência artificial</a></li>
+<li><a href="https://linnoff88-dev.github.io/arckhe-formacao-competencia-fundamentos-v73/cursos/">Todos os cursos</a></li>
+</ul>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-formacao-competencia-fundamentos-v73">arckhe-formacao-competencia-fundamentos-v73</a></div>
+</body>
+</html>

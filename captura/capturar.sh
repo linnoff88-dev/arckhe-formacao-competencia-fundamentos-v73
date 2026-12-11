@@ -6,13 +6,13 @@
 #
 # Bancada = um ~/fundamentos-kit clonado de novo a cada bloco (o a1a é o próprio clone), apagado no fim.
 # O HOME fica o real: o claude -p usa o login da assinatura que está nele.
-# KIT_LOCAL=<pasta> faz o `git clone https://github.com/inematds/formacao-competencia-fundamentos-kit` vir dessa
+# KIT_LOCAL=<pasta> faz o `git clone https://github.com/linnoff88-dev/formacao-competencia-fundamentos-kit` vir dessa
 # pasta (antes do push); sem ela, clona do GitHub de verdade.
 # Blocos com claude -p (a2c, a3a, a5b, a6a, a6b) gastam um pouco da assinatura; o texto do modelo muda a cada vez,
 # por isso o "pronto quando" deles é a linha OK do checar.py, não a frase do modelo.
 set -uo pipefail
 C=$(cd "$(dirname "$0")" && pwd)
-REPO=https://github.com/inematds/formacao-competencia-fundamentos-kit
+REPO=https://github.com/linnoff88-dev/formacao-competencia-fundamentos-kit
 SEM_CAPTURA="a7c-atalho"     # mexe no ~/.local/bin de verdade e depende do CLI que o aluno criou
 alvos=("$@"); [ ${#alvos[@]} -eq 0 ] && alvos=($(cd "$C/blocos" && ls *.sh | sed 's/\.sh$//'))
 git_env=(); [ -n "${KIT_LOCAL:-}" ] && git_env=(GIT_CONFIG_COUNT=1 "GIT_CONFIG_KEY_0=url.$KIT_LOCAL.insteadOf" "GIT_CONFIG_VALUE_0=$REPO")

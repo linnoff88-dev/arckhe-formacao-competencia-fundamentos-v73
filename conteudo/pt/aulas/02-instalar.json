@@ -322,7 +322,7 @@
         {
           "rot": "Terminal · baixar o kit",
           "icone": "terminal",
-          "conteudo": "cd ~ && git clone -q https://github.com/inematds/formacao-competencia-fundamentos-kit fundamentos-kit\ncd fundamentos-kit && git checkout -q aula2 && python3 checar.py ambiente"
+          "conteudo": "cd ~ && git clone -q https://github.com/linnoff88-dev/formacao-competencia-fundamentos-kit fundamentos-kit\ncd fundamentos-kit && git checkout -q aula2 && python3 checar.py ambiente"
         }
       ],
       "saida": {

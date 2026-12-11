@@ -1,6 +1,6 @@
 # PLANO — O agente que faz (Formação Competência com Agentes · curso 1 de 15)
 
-- Formato: INEMA Learning v7.3 (skill `formato-curso-v73`). Nada publicado (sem remote, sem push).
+- Formato: ARCKHÉ AI Learning v7.3 (skill `formato-curso-v73`). Nada publicado (sem remote, sem push).
 - Público: leigo a iniciante técnico que vai começar a usar o Claude Code no terminal.
 - Promessa: sair do chat (você copia e cola) para o agente que faz (ele lê, muda, roda e confere), com segurança, e terminar com um comando seu, criado a partir da documentação de uma API.
 - Kit: `~/projetos/formacao-competencia-fundamentos-kit` (tags `aula1`…`aula7`): projeto `padaria/` com um erro de propósito, `checar.py` que confere cada "pronto quando" sem modelo, API de treino local (`api-local/`) e CLI de referência.

@@ -1,9 +1,12 @@
 # O agente que faz (Formação Competência com Agentes · curso 1 de 15)
 
-Curso aberto e gratuito do INEMA.CLUB, formato INEMA Learning v7.3: Claude Code no terminal, do zero. Sete aulas: chat × agente e o loop, instalar e abrir na pasta certa, permissões e a trava do `.env`, contexto e sessões, pedido com "pronto quando", explorar e planejar, e da documentação de uma API ao seu próprio comando.
+![ARCKHÉ AI](capa/capa.png)
+
+
+Curso aberto e gratuito do ARCKHÉ AI, formato ARCKHÉ AI Learning v7.3: Claude Code no terminal, do zero. Sete aulas: chat × agente e o loop, instalar e abrir na pasta certa, permissões e a trava do `.env`, contexto e sessões, pedido com "pronto quando", explorar e planejar, e da documentação de uma API ao seu próprio comando.
 
 - Plano, fontes e datas de conferência: `PLANO.md`.
-- Kit (repo próprio, uma tag por aula): `~/projetos/formacao-competencia-fundamentos-kit` (remoto previsto: `inematds/formacao-competencia-fundamentos-kit`).
+- Kit (repo próprio, uma tag por aula): `~/projetos/formacao-competencia-fundamentos-kit` (remoto previsto: `linnoff88-dev/formacao-competencia-fundamentos-kit`).
 - Estado: **local, não publicado** (aguardando revisão do Nei).
 
 ## O processo, do início ao fim
@@ -20,8 +23,8 @@ Curso aberto e gratuito do INEMA.CLUB, formato INEMA Learning v7.3: Claude Code 
 10. 🤖 Revisor independente (Agent novo), nota em `~/projetos/wifi/scripts/revisor-nota.py`.
 11. 🧠 Publicar (só depois da revisão do Nei): commit + push dos dois repos, GitHub Pages da raiz da main.
 
-## Mais no INEMA.CLUB
+## Mais no ARCKHÉ AI
 
-- [Ficha deste curso](https://www.inema.club/cursos/395-formacao-competencia-com-agentes-1-o-agente-que-faz-pare-de-copiar-e-colar-v7-3/)
-- [Guia: como aprender inteligência artificial](https://www.inema.club/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.inema.club/cursos/)
+- [Ficha deste curso](https://linnoff88-dev.github.io/arckhe-formacao-competencia-fundamentos-v73/cursos/395-formacao-competencia-com-agentes-1-o-agente-que-faz-pare-de-copiar-e-colar-v7-3/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-formacao-competencia-fundamentos-v73/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-formacao-competencia-fundamentos-v73/cursos/)
